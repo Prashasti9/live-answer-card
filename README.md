@@ -40,8 +40,6 @@ than raising.
 
 ## Run it
 
-## Run it
-
 Live: **[live-answer-card.onrender.com](https://live-answer-card.onrender.com)** — opens straight into the scripted live call ·
 landing page: [live-answer-card-landing.onrender.com](https://live-answer-card-landing.onrender.com)
 
