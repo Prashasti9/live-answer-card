@@ -28,10 +28,9 @@ mock-first: it runs offline, so the demo survives a dead mic or venue wifi.
 - **`trigger.py`** — `should_fire()`, the decision layer and the heart of the
   product. It rejects small talk, pricing, repeats, and non-questions, biased
   toward precision: a missed card is safer than one firing mid-conversation.
-- **`retrieval.py` / `ingest.py`** — provides the retrieval interface used by the demo. 
-  The hackathon version uses a mock retrieval path over the product corpus so the
-  full pipeline can run reliably offline. ChromaDB-backed retrieval is planned as
-  the next iteration.
+- **`retrieval.py` / `ingest.py`** — retrieval layer for the product corpus. 
+  The hackathon demo uses a mock retrieval path for offline reliability; 
+  ChromaDB-backed retrieval is planned for a future iteration.
 - **`model_client.py`** — one provider-agnostic fast-model entry point. Returns
   `""` on any timeout or error and retries once against a fallback provider, so
   a single model going down never stops the demo.
