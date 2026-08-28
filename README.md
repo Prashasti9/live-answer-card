@@ -40,19 +40,28 @@ than raising.
 
 ## Run it
 
+## Run it
+
 Live: **[live-answer-card.onrender.com](https://live-answer-card.onrender.com)** — opens straight into the scripted live call ·
 landing page: [live-answer-card-landing.onrender.com](https://live-answer-card-landing.onrender.com)
 
 ```sh
 pip install -r requirements.txt
-python ingest.py            # build the corpus vector store (once)
-streamlit run app.py        # opens in Live mode and plays the mock call
+streamlit run app.py        # opens the app and plays the scripted mock call
 pytest -q                   # offline test suite
 ```
 
+The hackathon demo uses a mock retrieval path so the full pipeline can run
+reliably offline.
+
 Real microphone mode (local only): put `ELEVENLABS_API_KEY` and
 `AUDIO_USE_MOCK=false` in `.env`, restart, and speak — the pipeline runs
-mic → realtime STT → trigger → retrieval → card inside the ~3-second pause.
+
+mic → realtime STT → trigger → mock retrieval → card
+
+inside the ~3-second pause.
+
+ChromaDB-backed retrieval over the product corpus is planned for a future iteration.
 
 ## Contributors & Roles
 
