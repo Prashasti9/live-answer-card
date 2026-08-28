@@ -49,15 +49,9 @@ streamlit run app.py        # opens the app and plays the scripted mock call
 pytest -q                   # offline test suite
 ```
 
-The hackathon demo uses a mock retrieval path so the full pipeline can run
-reliably offline.
+The hackathon demo uses a mock retrieval path so the full pipeline can run reliably offline.
 
-Real microphone mode (local only): put `ELEVENLABS_API_KEY` and
-`AUDIO_USE_MOCK=false` in `.env`, restart, and speak — the pipeline runs
-
-mic → realtime STT → trigger → mock retrieval → card
-
-inside the ~3-second pause.
+For real microphone mode (local only), add `ELEVENLABS_API_KEY` and`AUDIO_USE_MOCK=false` to `.env`, restart the app, and speak. The pipeline runs mic → realtime STT → trigger → mock retrieval → card within about three seconds.
 
 ChromaDB-backed retrieval over the product corpus is planned for a future iteration.
 
