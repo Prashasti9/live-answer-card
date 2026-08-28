@@ -53,7 +53,6 @@ The hackathon demo uses a mock retrieval path so the full pipeline can run relia
 
 For real microphone mode (local only), add `ELEVENLABS_API_KEY` and`AUDIO_USE_MOCK=false` to `.env`, restart the app, and speak. The pipeline runs mic → realtime STT → trigger → mock retrieval → card within about three seconds.
 
-ChromaDB-backed retrieval over the product corpus is planned for a future iteration.
 
 ## Contributors & Roles
 
@@ -72,3 +71,13 @@ Listed alphabetically.
 > engineering artifact; the generated code is their output. Implementation
 > code (`app.py`, `retrieval.py`, `ingest.py`, `trigger.py`, and the test
 > suite) was agent-generated from the prompts and specs above.
+
+## Roadmap
+
+### Next iteration
+
+- Replace the mock retrieval path with ChromaDB-backed retrieval over the product corpus.
+- Connect retrieval to the live pipeline: speech-to-text → trigger → retrieval → keyword card.
+- Preserve source attribution and confidence scoring for retrieved answers.
+- Validate the end-to-end flow in both mock and real microphone modes.
+- Measure whether the full pipeline stays within the ~3-second response target.
